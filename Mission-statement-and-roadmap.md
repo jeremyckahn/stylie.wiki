@@ -12,3 +12,4 @@ Here are the current goals for the project:
 * Support for multiple actors.
 * Provide mechanisms for creating and managing nested timelines.
 * Code keyframes: A system for associating keyframes with user-defined JavaScript functions.
+* Undo/redo functionality
