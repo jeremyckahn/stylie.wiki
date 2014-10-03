@@ -8,9 +8,13 @@ Rather than list a bunch of features and tie them to dates, this list serves to 
 
 Here are the current goals for the project:
 
-* Integrate [rekapi-timeline](https://github.com/jeremyckahn/rekapi-timeline).  This will replace the current [rekapi-controls](https://github.com/jeremyckahn/rekapi-controls)-based timeline scrubber.
+* ~~Integrate [rekapi-timeline](https://github.com/jeremyckahn/rekapi-timeline).  This will replace the current [rekapi-controls](https://github.com/jeremyckahn/rekapi-controls)-based timeline scrubber.~~
 * Support for multiple actors.
 * Provide mechanisms for creating and managing nested timelines.
 * Code keyframes: A system for associating keyframes with user-defined JavaScript functions.
 * Undo/redo functionality.
 * Bulk keyframe editing controls.
+
+## Notes
+
+* [rekapi-timeline](https://github.com/jeremyckahn/rekapi-timeline) integration has been cancelled.  After bit of experimentation and a lot of thought, I don't feel that a traditional timeline fits in well with how Stylie works.  If you would like to see this feature implemented, feel free to open up [an issue](https://github.com/jeremyckahn/stylie/issues) to discuss it.
