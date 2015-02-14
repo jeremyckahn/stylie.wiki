@@ -1,6 +1,6 @@
 # Mission statement
 
-The intent of Stylie is to provide a powerful, intuitive UI for creating simple and complex web animations.
+The intent of Stylie is to provide a powerful, intuitive UI for creating web animations.
 
 # Roadmap
 
